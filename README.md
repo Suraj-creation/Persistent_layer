@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/readme/project-mark.svg" alt="Language-Grounded Learner State project mark" width="112">
+  <img src="docs/readme/project-art.webp" alt="Learner model updated by a visible evidence slip" width="220">
 </p>
 
 <h1 align="center">Language-Grounded Learner State</h1>
